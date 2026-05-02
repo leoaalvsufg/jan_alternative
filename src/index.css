@@ -1,0 +1,83 @@
+/* highlight.js theme for code blocks */
+@import 'highlight.js/styles/github-dark.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Dark theme as default */
+body {
+  @apply bg-dark-900 text-dark-100;
+}
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-dark-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-dark-500;
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #565869 #202123;
+}
+
+/* Code block styling */
+pre code.hljs {
+  @apply rounded-md p-4 text-sm;
+}
+
+/* Markdown content styling */
+.prose pre {
+  @apply bg-dark-950 rounded-md overflow-x-auto;
+}
+
+.prose code:not(pre code) {
+  @apply bg-dark-700 text-dark-100 px-1.5 py-0.5 rounded text-sm;
+}
+
+.prose a {
+  @apply text-blue-400 hover:text-blue-300 underline;
+}
+
+.prose ul, .prose ol {
+  @apply pl-6;
+}
+
+.prose li {
+  @apply mb-1;
+}
+
+.prose blockquote {
+  @apply border-l-4 border-dark-600 pl-4 italic text-dark-400;
+}
+
+.prose table {
+  @apply w-full border-collapse;
+}
+
+.prose th, .prose td {
+  @apply border border-dark-600 px-3 py-2 text-left;
+}
+
+.prose th {
+  @apply bg-dark-800;
+}
